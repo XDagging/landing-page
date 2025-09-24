@@ -19,7 +19,8 @@ export default function Footer(props) {
   <aside className="grid-flow-col items-center">
         <div className="flex flex-col">
 
-        <p className="font-2 font-bold">Made with ❤️ in DC</p>
+        <p className="font-2 font-bold">Law Offices of
+Sam A. Gawad, Jr., Esp.</p>
         <p className="font-1 font-semibold">Copyright © {new Date().getFullYear()} - All right reserved</p>
 
         </div>
